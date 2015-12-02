@@ -72,7 +72,7 @@ Welcome to the Test wiki!
             makeres.SequenceNmbr = "51818";
 
             SourceType a = new SourceType();
-            a.RequestorID = new SourceTypeRequestorID() { Type = "4", ID = "C6E0D83FFEC043A4" };
+            a.RequestorID = new SourceTypeRequestorID() { Type = "4", ID = "" };
 
             SourceType[] test = new SourceType[] { a };
 
